@@ -1,0 +1,16 @@
+{
+    "slides":[
+        {
+            "src": "/food1.jpg",
+            "alt": "food1"
+        },
+             {
+            "src": "/food2.jpg",
+            "alt": "food2"
+        },
+             {
+            "src": "/food3.jpg",
+            "alt": "food3"
+        }
+    ]
+}
