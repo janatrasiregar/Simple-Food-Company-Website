@@ -1,3 +1,4 @@
+import { Link, Outlet } from "react-router"
 
 export default function Navbar() { 
 
@@ -5,10 +6,15 @@ export default function Navbar() {
         <nav className="navbar">
             <img src="/RESTO.png" className="navbar-logo" id="navbar"></img>
             <ul>
-                <li><a href="#aboutus">About</a></li>
-                <li><a href="#menu">Menu</a></li>
-                <li><a href="#contact">Contact</a></li>
+                <Link to="/"><li>Home</li></Link>
+                <Link to="/about"><li>About</li></Link>
+                <Link to="/menu"><li>Menu</li></Link>
+                <Link to="/contact"><li>Contact</li></Link>
             </ul>
         </nav>
+
+        <main>
+            <Outlet/>
+        </main>
     </>)
 };
